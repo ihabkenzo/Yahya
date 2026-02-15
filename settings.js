@@ -1,10 +1,10 @@
-const settings = {
+hiconst settings = {
   // Bot Basic Info
   packname: 'SILA MD',
   author: 'Sir.Sila',
   botName: "SILA MD",
   botOwner: 'SILA',
-  ownerNumber: '255772346413',
+  ownerNumber: '254719323228',
   
   // Bot Version & Mode
   version: "1.0.0",
